@@ -24,3 +24,9 @@ next login for 15 minutes.
     hyprctl parazbuttons status   hyprctl parazbuttons skip <class>
 
 License: free to use, all rights reserved (see LICENSE.txt).
+
+## Stage Manager
+
+Each stage is one desktop with its own set of apps. Move the pointer to the left edge to bring up the strip, then click a card to switch. Ctrl + number creates a desktop or jumps to it.
+
+▶ [Watch the demo](https://github.com/parasharkhangembam-ctrl/paraz-os-plugins/releases/download/plugins-2026.11.15-1008-h0.56.2/paraz-stage-manager.mp4)
